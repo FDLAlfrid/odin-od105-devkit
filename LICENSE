@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 cve-2019-2215-oppo-a77t contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------
+适用范围（非许可条款本身，仅为说明）
+
+本许可覆盖本仓库的自研部分：main/scripts/ 下的全部 shell 脚本、start_up/ 下的
+入口脚本、src/probe26.c、src/wb_*.c、src/su_stub_selinux.c、src/build*.sh，
+以及本仓库的文档。
+
+不覆盖 src/Superuser_phhusson/（phh Superuser 的 fork）—— 那棵子树是混合许可，
+其中参与 su 编译的 Superuser/jni/su/binds.c 为 GPLv3，因此 **main/bins/su 这个
+二进制必须按 GPLv3 分发**。完整审计见 THIRD_PARTY_LICENSES.md。
+--------------------------------------------------------------------------
