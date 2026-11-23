@@ -61,7 +61,7 @@ bash src/verify_repro.sh        # 校验「随包源码 → main/bins/su」是�
 | 部分 | 许可 |
 |---|---|
 | 自研部分（`main/scripts/`、`start_up/`、`src/*.c`、`src/*.sh`、文档） | **MIT** |
-| `src/Superuser_phhusson/` 源码树 | 混合（多数 Apache-2.0，树根 GPLv3） |
+| `src/Superuser_phhusson/` 源码树 | 混合（多数 Apache-2.0，root GPLv3） |
 | **`main/bins/su`** | **GPLv3** |
 | 授权端 APK `me.phh.superuser`（未随包） | **GPLv3** |
 
